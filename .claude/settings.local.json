@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:stitch.withgoogle.com)",
+      "Skill(update-config)",
+      "Skill(update-config:*)",
+      "Read(//c/Users/gmwyn/.claude/**)",
+      "Bash(claude mcp:*)",
+      "Bash(\"/c/Users/gmwyn/AppData/Roaming/Claude/claude-code/2.1.78/claude.exe\" mcp:*)"
+    ]
+  }
+}
